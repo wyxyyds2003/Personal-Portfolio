@@ -1,0 +1,19 @@
+.grainient-container {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  background: #120605;
+}
+
+.grainient-container canvas {
+  width: 100%;
+  height: 100%;
+  display: block;
+  opacity: 0;
+  animation: grainient-canvas-in .7s ease-out forwards;
+}
+
+@keyframes grainient-canvas-in {
+  to { opacity: 1; }
+}
